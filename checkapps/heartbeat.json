@@ -1,5 +1,5 @@
 {
-  "ok": false,
-  "detail": "HTTP 000000",
-  "checked_at": "2026-12-08T06:10:27Z"
+  "ok": true,
+  "detail": "HTTP 200",
+  "checked_at": "2026-12-08T18:54:03Z"
 }
